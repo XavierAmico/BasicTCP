@@ -5,6 +5,7 @@
 #include <iostream>
 #include <cstring>
 
+// Socket Connection using Ipv4
 bool Server::createSocket()
 {
 	// AF_INET means IPv4 and Sock Stream means a TCP socket
